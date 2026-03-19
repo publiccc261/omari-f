@@ -1,0 +1,188 @@
+/* Main App Container */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f0f4f0;
+}
+
+/* ==================== HEADER ==================== */
+.header {
+  background: #ffffff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  color: #333;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.back-btn:hover { color: #50B849; }
+
+.logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #50B849;
+  letter-spacing: -0.5px;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu-line {
+  width: 24px;
+  height: 3px;
+  background: #333;
+  border-radius: 2px;
+}
+
+/* ==================== MAIN CONTENT ==================== */
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+.container {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(80, 184, 73, 0.12);
+  max-width: 550px;
+  width: 100%;
+  padding: 3rem 2.5rem;
+}
+
+.form-title {
+  font-size: 1.75rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+.form-subtitle {
+  text-align: center;
+  color: #888;
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+}
+
+/* Progress Indicator */
+.progress-indicator {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.progress-dot {
+  width: 60px;
+  height: 4px;
+  background: #e0e0e0;
+  border-radius: 2px;
+  transition: background 0.3s;
+}
+
+.progress-dot.active { background: #50B849; }
+
+/* ==================== FORM STYLES ==================== */
+.form-group { margin-bottom: 1.5rem; }
+
+.form-label {
+  display: block;
+  font-size: 0.9rem;
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.form-select,
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #333;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+.form-select:focus,
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: #50B849;
+  box-shadow: 0 0 0 3px rgba(80, 184, 73, 0.1);
+}
+
+.form-select { cursor: pointer; background: white; }
+.form-input::placeholder,
+.form-textarea::placeholder { color: #aaa; }
+.form-textarea { resize: vertical; min-height: 80px; }
+
+/* ==================== NEXT BUTTON ==================== */
+.next-btn {
+  width: 100%;
+  padding: 1rem;
+  background: #50B849;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  margin-top: 2rem;
+  letter-spacing: 0.3px;
+}
+
+.next-btn:hover {
+  background: #43a03c;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(80, 184, 73, 0.35);
+}
+
+.next-btn:active { transform: translateY(0); }
+
+/* ==================== FOOTER ==================== */
+.footer {
+  background: #50B849;
+  padding: 1rem;
+  text-align: center;
+  color: white;
+  font-size: 0.85rem;
+}
+
+/* ==================== MOBILE ==================== */
+@media (max-width: 600px) {
+  .header { padding: 1rem 1.5rem; }
+  .logo { position: static; transform: none; }
+  .container { padding: 2rem 1.5rem; }
+  .form-title { font-size: 1.5rem; }
+}
